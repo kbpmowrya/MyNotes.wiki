@@ -18,4 +18,6 @@ We can pass parameters to methods
 donton methods
 ![image](https://github.com/user-attachments/assets/648e3895-f262-4639-b92c-a2130fd40796)
 
+[5 Useful Generator Functions In Python](https://www.youtube.com/watch?v=1OSEzdOpmWQ)
+![image](https://github.com/user-attachments/assets/d3285295-1a22-486e-8d7b-f1e09234bf42)
 
