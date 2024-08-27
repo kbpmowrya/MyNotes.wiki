@@ -44,3 +44,19 @@ Theme:
 
 [KEYCLOAK VERSION 18 THEME CUSTOMIZATION IN HINDI (youtube.com)](https://www.youtube.com/watch?v=7ADvDcRnCuM) – Hindi లో వుంది.
 
+Multifactor Authentication:
+API:
+https://documenter.getpostman.com/view/7294517/SzmfZHnd#12b1b64f-372b-47b5-a01f-0418fd9515c4 – Postman Collection…
+
+Docker and Keycloak:
+
+[Complete Guide to Keycloak On Docker - DEV To PROD (youtube.com)](https://www.youtube.com/watch?v=_5a_r7iBC6Q)  
+
+Keycloak Microservices:
+
+[How to secure your Microservices with Keycloak - Thomas Darimont (youtube.com)](https://www.youtube.com/watch?v=FyVHNJNriUQ) 
+ 
+Kubernets vs Keycloak:
+
+[Quick Quotes_16-9_v3b | Hapag-Lloyd (youtube.com)](https://www.youtube.com/watch?v=NZI3C6vdjQk) 
+
