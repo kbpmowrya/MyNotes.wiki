@@ -5,6 +5,8 @@ Daily:
 
 [Builder design pattern](https://medium.com/@thecodebean/builder-design-pattern-implementation-in-java-6adc6fd99ee0)
 
+[Mastering spring-data-jpa projections](https://medium.com/javarevisited/mastering-projections-in-spring-data-jpa-a-comprehensive-introduction-7bc2e64e4c14)
+
 3 days:
 
 
