@@ -1,0 +1,1 @@
+[creating spring boot custom validators](https://medium.com/@cat.edelveis/creating-spring-boot-custom-validators-17790c33447e)
