@@ -9,6 +9,8 @@ Daily:
 
 [Microservice Architecture](https://s3.amazonaws.com/baeldung.com/A+Microservice+Architecture+with+Spring+Boot+and+Spring+Cloud.pdf?__s=km5yxq7xfob7mnwsk4eu)
 
+https://medium.com/javarevisited/improving-api-performance-with-javas-completablefuture-a-practical-approach-abe9ece2dfcd 
+
 https://medium.com/javarevisited/stop-using-if-else-statements-in-java-57234e13bf9d 
 
 https://www.youtube.com/clip/Ugkx8t0qfdkmn40BFDp6kHEFPFoXXxHpETtU 
