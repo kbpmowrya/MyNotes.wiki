@@ -11,6 +11,8 @@ Daily:
 
 https://medium.com/javarevisited/stop-using-if-else-statements-in-java-57234e13bf9d 
 
+https://www.youtube.com/clip/Ugkx8t0qfdkmn40BFDp6kHEFPFoXXxHpETtU 
+
 https://medium.com/javarevisited/lambda-expression-in-java-439268b0ab97 
 
 https://medium.com/javarevisited/improving-api-performance-with-javas-completablefuture-a-practical-approach-abe9ece2dfcd 
